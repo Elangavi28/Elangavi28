@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Elangavi%20Sendurpandi&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Developer%20%7C%20LLM%2C%20RAG%20%26%20Agents&descAlignY=58" width="100%" alt="Elangavi Sendurpandi, AI Developer" />
+<h1>Elangavi Sendurpandi</h1>
+<h3>AI Developer | LLM, RAG & Agents</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=I+build+LLM-powered+applications;RAG+pipelines+and+multi-agent+systems;Python+%7C+FastAPI+%7C+LangGraph+%7C+CrewAI" alt="Typing introduction" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/elangavi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/elangavisendurpandi/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elangavisendurpandi@gmail.com)
 
 </div>
