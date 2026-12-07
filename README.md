@@ -62,9 +62,6 @@ I'm an AI Developer from **Chennai, India** who builds and ships LLM-powered app
 <div align="center">
 
 
-
-<img src="https://streak-stats.demolab.com?user=Elangavi28&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
 </div>
 
 ---
